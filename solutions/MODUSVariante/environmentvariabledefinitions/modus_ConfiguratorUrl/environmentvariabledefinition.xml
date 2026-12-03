@@ -1,0 +1,13 @@
+<environmentvariabledefinition schemaname="modus_ConfiguratorUrl">
+  <description default="Basis-URL der Produktkonfigurator-Web-App fuer den Iframe in Dynamics 365 Sales.">
+    <label description="Basis-URL der Produktkonfigurator-Web-App fuer den Iframe in Dynamics 365 Sales." languagecode="1031" />
+  </description>
+  <displayname default="Konfigurator-URL">
+    <label description="Konfigurator-URL" languagecode="1031" />
+  </displayname>
+  <introducedversion>1.0.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>1</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>
